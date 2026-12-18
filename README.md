@@ -61,6 +61,7 @@ Each label entry has these fields:
 - `i`: the image path, relative to the repository root.
 - `c`: the category: `original`, `custom` or `romhack`.
 - `a`: the author of the image. Leave it empty when the author is unknown. Entries without this field are treated the same as an empty author.
+- `k`: the cartridge colour id (as defined in the app's `CartColors`) that this label belongs with. While this label is the one shown for a game in the cartridge menu, the cartridge is shown in this colour. This is meant for ROM hack labels whose cartridge colour cannot be derived from the ROM header (for example the full-colour editions of Pocket Monsters Red / Green / Blue, whose base ROMs are the Japanese grey-cartridge releases). Leave the field out for entries without a fixed cartridge colour. A colour the player picked manually for the game still takes precedence.
 
 The `crc` map maps a ROM CRC32 (8 uppercase hex digits) to the position of its entry in the `labels` array.
 
