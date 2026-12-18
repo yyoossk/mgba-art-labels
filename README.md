@@ -61,7 +61,7 @@ Each label entry has these fields:
 - `i`: the image path, relative to the repository root.
 - `c`: the category: `original`, `custom` or `romhack`.
 - `a`: the author of the image. Leave it empty when the author is unknown. Entries without this field are treated the same as an empty author.
-- `k`: the cartridge colour id (as defined in the app's `CartColors`) that this label belongs with. While this label is the one shown for a game in the cartridge menu, the cartridge is shown in this colour. This is meant for ROM hack labels whose cartridge colour cannot be derived from the ROM header (for example the full-colour editions of Pocket Monsters Red / Green / Blue, whose base ROMs are the Japanese grey-cartridge releases). Leave the field out for entries without a fixed cartridge colour. A colour the player picked manually for the game still takes precedence.
+- `k`: the cartridge colour id (as defined in the app's `CartColors`) that this label belongs with. While this label is the one shown for a game in the cartridge menu, the cartridge is shown in this colour. This is meant for ROM hack labels whose cartridge colour cannot be derived from the ROM header (for example the full-colour editions of Pocket Monsters Red / Green / Blue / Pikachu, whose base ROMs are the Japanese grey-cartridge releases). Leave the field out for entries without a fixed cartridge colour. A colour the player picked manually for the game still takes precedence.
 
 The `crc` map maps a ROM CRC32 (8 uppercase hex digits) to the position of its entry in the `labels` array.
 
@@ -219,6 +219,7 @@ JPN（日本）、USA（アメリカ）、EUR（ヨーロッパ）、NOE（ド�
 - `i`: 画像の道。リポジトリの最上位からの相対です。
 - `c`: 種類。`original`、`custom`、`romhack` のどれか。
 - `a`: 画像の作者。分からないときは空にします。この項目が無い項目も、作者なしとして同じに扱います。
+- `k`: そのラベルと組み合わせるカートリッジの色の ID（アプリの `CartColors` で定義されているもの）。カートリッジメニューでそのラベルが表示されている間、カートリッジはこの色で表示されます。ROM のヘッダーからは色が決められないロムハックのラベル向けです（例: ポケットモンスター 赤・緑・青・ピカチュウのフルカラー版。元の ROM は日本版のグレーカートリッジです）。決まった色が無い項目では、この項目自体を入れません。プレイヤーが手動で選んだ色があれば、そちらが優先されます。
 
 `crc` の対応表は、ROM の CRC32（大文字16進8桁）から `labels` 配列の位置を引くものです。
 
